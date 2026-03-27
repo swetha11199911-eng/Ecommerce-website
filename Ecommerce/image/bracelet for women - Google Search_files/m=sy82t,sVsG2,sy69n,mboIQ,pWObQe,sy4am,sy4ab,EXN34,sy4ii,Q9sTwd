@@ -1,0 +1,40 @@
+loaded_h_0(function(_){var window=this;
+_.nps=_.y("sVsG2",[]);
+_.v("sVsG2");
+var H2w=async function(a){var b=(0,_.Lf)(),c=b();b=b(1);try{const d=b(await c(_.Awh(a)))||a.getData("iie").Ob();d&&!a.oa&&(a.oa=d,G2w(a,!1))}finally{c()}},G2w=function(a,b){a.isExpanded=!0;a.Ya("yKDmZd").removeClass("iERlS");a.Ya("TZguff").removeClass("gGiFsd");const c=a.Ya("U6pnxc"),d=a.Ya("jy5nuf");c.hide();d.show();a.Ya("TZguff").el().setAttribute("aria-expanded","true");!c.isEmpty()&&b&&_.Tv(c.el())},I2w=class extends _.os{constructor(a){super(a.Oa);this.Aa=this.isExpanded=this.oa=!1;H2w(this);
+a=this.Ya("yKDmZd");a.isEmpty()||(a=a.el(),a.scrollHeight!==0&&a.scrollHeight<=a.clientHeight+20&&(G2w(this,!1),this.Aa=!0),this.isExpanded?this.Ya("jy5nuf").show():this.Ya("U6pnxc").show())}async eR(){var a=(0,_.Lf)(),b=a();a=a(1);try{a(await b(H2w(this)))}finally{b()}}Ba(){if(!this.Aa)if(this.isExpanded){this.isExpanded=!1;this.Ya("yKDmZd").addClass("iERlS");this.Ya("TZguff").addClass("gGiFsd");const a=this.Ya("jy5nuf"),b=this.Ya("U6pnxc");a.hide();b.show();this.Ya("TZguff").el().setAttribute("aria-expanded",
+"false");!a.isEmpty()&&_.Tv(a.el())}else G2w(this,!0)}};I2w.prototype.$wa$XkIeTc=function(){return this.Ba};I2w.prototype.$wa$e4mHGd=function(){return this.eR};_.qs(_.nps,I2w);
+_.x();
+_.TIr=_.y("mboIQ",[_.Tq]);
+_.v("mboIQ");
+var MZw=(a,b)=>_.lZk(a,b)?a.Dx().Lq().length>0:!1,NZw=function(a,b,c,d,e,f,g){_.ZRl(a);let h="";_.T(b,null,k=>k.Rh(),k=>k.zf());_.T(b,!1,k=>_.B(k,12));h+="<div"+_.W(_.VRl(a,b,c,d,e,f,g)+"")+_.X(_.WRl(a,b,c,d,e,f,g)+"")+_.V(_.URl(a,b,c,d,e,f,g)+"")+">";b=_.$Rl(a,b,c,d,e,f,g);c=a.Da();c!==""&&(h+=" <style>"+c+"</style>");h+=b+_.LA(a)+"</div>";a.Ea();return h},OZw=class{constructor(a){this.Aa=a;this.Ba=null}render(){const a=_.Hm(_.oA(NZw(this.Aa,this.Ka,this.Ma,this.Ha,this.Da,this.Ca,this.Ea)));this.Ba&&
+this.Ba.appendChild(a);return a}fill(a,b,c,d,e,f){this.Ka=a;this.Ma=b;this.Ha=c;this.Da=d;this.Ca=e;this.Ea=f}instantiate(a){this.Ba=a;this.Aa.Ma(a)}oa(){this.Aa.Ka();return NZw(this.Aa,this.Ka,this.Ma,this.Ha,this.Da,this.Ca,this.Ea)}},RZw=function(a){if(a.oa){var b=a.Ca(),c=_.iZk(a.oa,b),d=a.storage.has(c)?_.wU(a.storage.get(c),_.BT):null;a.Aa&&MZw(a.Aa,b)?(b=_.kZk(a.Aa,b),b=PZw(a,b),a.trigger("HDOvId",b),QZw(a,b)):_.lZk(d,b)?(b=_.kZk(d,b),b=PZw(a,b),a.trigger("HDOvId",b),QZw(a,b)):_.hZk(b,a.oa).then(e=>
+{e&&(e=PZw(a,e),a.trigger("HDOvId",e),a.storage.set(c,e.serialize()),QZw(a,e))},()=>{a.getRoot().setStyle("padding-bottom","");_.gf(Error("Cz`"+a.oa),{Gf:{t:"skp_rj"}})})}},PZw=function(a,b){const c=new _.BT,d=b.zf();_.ck(d,5,a.Ma);_.Ab(c,_.oLh,1,d);c.Ca(b.Dx());c.Da(b.IU());return c},QZw=function(a,b){var c=_.Ge(a.Ea);c=_.BD(c,c);c.Pa.add("google3.googledata.html.templates.gws.head.xjs.jslayout.service.compact_number.compact_number_formatter_service",new _.aNc);b=_.fil(new _.lX,b);c=new OZw(c);c.fill(b,
+!1,2,"p1QYQd",a.Ha,"");c.instantiate(null);b=c.render();a.Ea.appendChild(b);a.Da();a.dirty()},SZw=class extends _.os{static Ta(){return{jsdata:{Qla:_.LZw},service:{yc:_.Px}}}constructor(a){super(a.Oa);this.flags=a.jsdata.Qla;this.storage=_.B(this.flags,10)?_.qg("s",_.mLh):new _.YYk;this.Ea=this.getRoot().el();this.oa=_.jm(this.getData("docStrs"),"");this.Ha=_.fi(this.getData("isDesktopStandalone"),!1);this.Ma=_.nd(this.getData("rvc"),0);this.Ka=_.B(this.flags,18)||!1;this.yc=a.service.yc;this.Ka||
+(this.Aa=this.flags.Rh(),RZw(this))}Da(){const a=this.Ya("LUOjqe").el(),b=this.Ya("yBAhOb").el();a&&b&&(b.parentNode.insertBefore(a,b.nextSibling),_.pn(a,!0))}Ca(){return _.w8h(_.v8h(_.bZk(_.aZk(_.s8h(_.r8h(_.ZYk((new _.BU).Mk(this.Ba()),0),""),_.Fe(this.flags,3))),0),""),_.B(this.flags,13)?_.Fe(this.flags,14):0)}Ba(){return _.Qy(_.Py(this.yc.Xf())).get("udm")==="28"?9:10}};SZw.prototype.$wa$HC3us=function(){return this.Ba};SZw.prototype.$wa$BXtDOe=function(){return this.Ca};
+SZw.prototype.$wa$DcOAPb=function(){return this.Da};_.qs(_.TIr,SZw);
+
+
+
+_.x();
+_.v("pWObQe");
+var l8h,m8h,n8h,o8h;l8h=[0,_.F,-2,_.C,-1,_.F,_.D,_.H,_.jJh];m8h=_.Gb(_.j8h,l8h);n8h=_.Ib(l8h);_.p8h=class extends _.ko{static Ta(){return{service:{Ot:_.Zwh}}}constructor(a){super();this.Ot=a.service.Ot}T8(a){return new o8h(this.Ot,a)}Oz(a){a={pluginData:m8h(a)};return new o8h(this.Ot,a)}};
+o8h=class{constructor(a,b){this.Ot=a;this.pluginData=b.pluginData}getType(){return 11}async fetch(){var a=(0,_.Lf)(),b=a();a=a(1);try{({rfa:this.rfa,imageCount:this.imageCount}=a(await b(this.Ot.Gwe(_.t(this.pluginData,2),_.t(this.pluginData,3),_.wj(this.pluginData,8)!==1))))}finally{b()}}PB({rl:a}){const b=this.Ot.utb({dg:_.Ge(a)||_.t(this.pluginData,1)},this.pluginData.Ry());a.appendChild(b);return{kF:!0,eD:!0}}async render({rl:a}){if(this.rfa){var b=this.imageCount||_.Fe(this.pluginData,5)||1;
+if(b=this.Ot.Czc({dg:_.Ge(a)||_.t(this.pluginData,1)},{rfa:this.rfa,Oea:this.pluginData.Ry(),Uz:_.Fe(this.pluginData,4),imageCount:b,Gre:_.wj(this.pluginData,8)===3,Q2b:this.pluginData.wz()}))_.Jm(a),a.appendChild(b),_.Do(b),_.Pq()}}serialize(){return n8h(this.pluginData)}};_.Wf(_.k8h,_.p8h);
+_.x();
+_.F8h=_.y("EXN34",[_.q8h,_.k8h,_.g8h]);
+_.W7h=_.y("fx0x7e",[]);
+_.v("EXN34");
+_.zza();var G8h=class extends _.f8h{static Ta(){return{jsdata:{DPe:_.j8h},model:{uA:_.E8h},Nq:{cla:_.W7h},service:{CPe:_.p8h}}}constructor(a){super(a.Oa,a.jsdata.DPe,a.service.CPe);this.uA=a.model.uA;this.cla=a.Nq.cla}Rc(a){var b=this.pluginData;var c=_.Ge(a.ub.el());b=_.Yg(b,1,c);c=this.uA.Ry();_.Yg(b,6,c);_.t(this.pluginData,2)===""&&_.Yg(this.pluginData,2,this.uA.Ea);this.cla&&(b=this.pluginData,c=(new _.mT).oa(_.$T,this.cla.JK),_.Ab(b,_.mT,9,c));super.Rc(a)}};G8h.prototype.$wa$h5M12e=function(){return this.Rc};
+_.qs(_.F8h,G8h);
+_.x();
+_.Q3k=_.y("Q9sTwd",[_.Hy]);
+_.v("Q9sTwd");
+var R3k=function(a){a=a.Ya("aM8VBd");return!a.isEmpty()&&_.qn(a.ob())},T3k=function(a,b,c){if(b){_.Tv(b);var d=a.Ia("UtCV2e").ob();b=a.Ya("YodQId").ob();var e=a.Ya("FbqEcd").ob();b&&e&&d&&(d.style.height==="unset"&&_.Ym(d,"height",c?`${b.getBoundingClientRect().height}px`:`${e.getBoundingClientRect().height}px`),_.pn(b,!c),_.pn(e,c),_.Ym(d,"height",c?`${e.getBoundingClientRect().height}px`:`${b.getBoundingClientRect().height}px`),(0,_.bo)(()=>{_.Ym(d,"height","unset")},250),c&&S3k(a))}},S3k=function(a){const b=
+a.Ya("FbqEcd").ob();a=a.Ya("YodQId").ob();b&&_.qn(b)?b.focus({preventScroll:!0}):a&&a.focus({preventScroll:!0})},U3k=class extends _.os{static Ta(){return{jsdata:{rfa:_.iLh},kd:{Ki:{jsname:"zpo2ue",ctor:_.Jy}}}}constructor(a){super(a.Oa);this.oa=null;this.rfa=a.jsdata.rfa;if(this.Ki=a.kd.Ki)this.Aa=this.Ki.Ia("RhnPoe").children()}Da(a){R3k(this)||a&&a.targetElement&&T3k(this,a.targetElement.el(),!0)}Ea(a){!R3k(this)&&a&&a.targetElement&&(a=a.targetElement.el(),T3k(this,a,!1),S3k(this))}Ca(a){(a=a==
+null?void 0:a.targetElement.el())&&_.Tv(a);return!0}Ba(a){var b=a==null?void 0:a.ub;b&&(_.jm(b.getData("focusStatePath"),"")!==""&&_.jm(b.getData("zds"),"")!==""?(a=b.el(),_.Rg(a,"nAOxvc")):this.rfa&&(a={rfa:this.rfa,index:_.nd(b.getData("index"),0),lP:_.rj(this.rfa,12),Bc:b.el()},b=b.el(),_.Rg(b,"Cf8fSd",a)))}Kk(a){const b=a.event;let c;const d=(c=this.Ki)==null?void 0:c.isVisible();let e;if(!(b&&d&&((e=this.Aa)==null?0:e.size())))return this.oa=null,!1;switch(b.key){case "ArrowDown":this.preventDefault(a);
+if(this.oa===null){this.oa=0;let h;(h=this.Aa)==null||h.first().ob().focus()}else{var f=this.oa+1,g;if(a=(g=this.Aa)==null?void 0:g.get(f))this.oa++,a.focus()}break;case "ArrowUp":if(this.preventDefault(a),this.oa===0){this.oa=null;let h;(h=this.Ki)==null||h.Ia("oYxtQd").focus()}else this.oa!==null&&this.oa>0&&(g=this.oa-1,a=(f=this.Aa)==null?void 0:f.get(g))&&(this.oa--,a.focus())}return!1}preventDefault(a){(a=a.event)&&a.preventDefault()}};U3k.prototype.$wa$iZIFgc=function(){return this.preventDefault};
+U3k.prototype.$wa$uYT2Vb=function(){return this.Kk};U3k.prototype.$wa$fRwocb=function(){return this.Ba};U3k.prototype.$wa$PBR2fc=function(){return this.Ca};U3k.prototype.$wa$pJonBb=function(){return this.Ea};U3k.prototype.$wa$TiglPc=function(){return this.Da};_.qs(_.Q3k,U3k);
+_.x();
+});
+// Google Inc.

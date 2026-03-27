@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jwelux</title>
+  <style>
+
+   /* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #7b2ff7, #a64bf4);
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #00e5ff;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+}
+
+.nav-links .active {
+  color: gold;
+}
+
+/* RIGHT */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* SEARCH */
+.search-box {
+  padding: 8px 15px;
+  border-radius: 25px;
+  border: 2px solid gold;
+  background: black;
+  color: white;
+}
+
+/* CART */
+.cart {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* LOGIN */
+.login-btn {
+  background: gold;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* ================= SUB NAV ================= */
+.sub-navbar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  background: #fff;
+  flex-wrap: wrap;
+}
+
+.sub-navbar button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 25px;
+  background: #eee;
+  cursor: pointer;
+}
+
+.sub-navbar .active,
+.sub-navbar button:hover {
+  background: #7b2ff7;
+  color: white;
+}
+.checkout-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  z-index: 9999;
+}
+
+.popup-box {
+  background: white;
+  color: black; /* 🔥 heading visible fix */
+  padding: 25px;
+  width: 350px;
+  border-radius: 15px;
+  text-align: center;
+  position: relative;
+}
+
+.popup-box input,
+.popup-box select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.popup-box button {
+  background: gold;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.close {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  cursor: pointer;
+  font-size: 20px;
+}
+/* ================= PRODUCTS ================= */
+.products {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 200px;
+  padding: 15px;
+  border-radius: 15px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+.card p {
+  color: #7b2ff7;
+  font-weight: bold;
+}
+
+.card button {
+  background: gold;
+  border: none;
+  padding: 8px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.card button:hover {
+  background: #ffc107;
+}
+
+/* ================= POPUP ================= */
+.checkout-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  z-index: 9999;
+}
+
+.popup-box {
+  background: white;
+  color: black;
+  padding: 25px;
+  width: 350px;
+  border-radius: 15px;
+  text-align: center;
+  position: relative;
+}
+
+.popup-box input,
+.popup-box select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.popup-box button {
+  background: gold;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.close {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* ================= SUCCESS ================= */
+#step4 h1 {
+  color: green;
+}
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 20px 10px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.footer-box h2,
+.footer-box h3 {
+  margin-bottom: 10px;
+  color: gold;
+}
+
+.footer-box p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin: 8px 0;
+}
+
+.footer-box ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+  color: gold;
+  padding-left: 5px;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 20px;
+  padding-top: 10px;
+  font-size: 14px;
+}
+
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">💎 JewelLux</div>
+
+  <nav class="nav-links">
+    <a href="ecommerce website.html">Home</a>
+    <a href="Rings.html">Rings</a>
+    <a href="necklaces.html"class="active">Necklaces</a>
+    <a href="earrings.html">Earrings</a>
+    <a href="Bracelet.html">Bracelets</a>
+    <a href="Contacts.html">Contacts</a>
+  </nav>
+
+  <div class="right-section">
+    <input type="text" placeholder="Search earrings..." class="search-box">
+    <div class="cart" onclick="openPopup()">🛒 <span id="cartCount">0</span></div>
+    <script></script>
+    <button class="login-btn" onclick="openLogin()">Login</button>
+  </div>
+</header>
+
+<script>
+    function addToCart(name, price) {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  // product add
+  cart.push({ name, price });
+
+  // save
+  localStorage.setItem("cart", JSON.stringify(cart));
+
+  // count update
+  document.getElementById("cartCount").innerText = cart.length;
+}
+</script>
+
+<!-- POPUP -->
+<div class="checkout-popup" id="popup">
+
+  <div class="popup-box">
+
+    <span class="close" onclick="closePopup()">×</span>
+
+    <!-- STEP 1 -->
+    <div id="step1">
+      <h2>Product Summary</h2>
+      <div id="cartItems"></div>
+      <h3 id="total"></h3>
+      <button onclick="nextStep(2)">Next</button>
+    </div>
+
+    <!-- STEP 2 -->
+    <div id="step2" style="display:none;">
+      <h2>Checkout Details</h2>
+      <input placeholder="Name">
+      <input placeholder="Address">
+      <input placeholder="Phone">
+      <button onclick="nextStep(3)">Next</button>
+    </div>
+
+    <!-- STEP 3 -->
+    <div id="step3" style="display:none;">
+      <h2>Payment Method</h2>
+      <select>
+        <option>Cash on Delivery</option>
+        <option>UPI</option>
+        <option>Card</option>
+      </select>
+      <button onclick="placeOrder()">Place Order</button>
+    </div>
+<div id="step4" style="display:none;">
+  <h1>🎉 Order Successful!</h1>
+  <p>Thank you for shopping 💎</p>
+
+  <button onclick="continueShopping()">Continue Shopping</button>
+  <script>
+    function continueShopping() {
+  window.location.href = "ecommerce website.html";
+}
+  </script>
+</div>
+  </div>
+<script>
+    // OPEN POPUP
+function openPopup() {
+  document.getElementById("popup").style.display = "flex";
+
+  // reset steps
+  document.getElementById("step1").style.display = "block";
+  document.getElementById("step2").style.display = "none";
+  document.getElementById("step3").style.display = "none";
+  document.getElementById("step4").style.display = "none";
+
+  loadCart();
+}
+
+// CLOSE POPUP
+function closePopup() {
+  document.getElementById("popup").style.display = "none";
+}
+
+// LOAD CART DATA
+function loadCart() {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  let container = document.getElementById("cartItems");
+  let total = 0;
+
+  container.innerHTML = "";
+
+  cart.forEach(item => {
+    container.innerHTML += `<p>${item.name} - ₹${item.price}</p>`;
+    total += item.price;
+  });
+
+  document.getElementById("total").innerText = "Total: ₹" + total;
+}
+
+// STEP SWITCH
+function nextStep(step) {
+  document.getElementById("step1").style.display = "none";
+  document.getElementById("step2").style.display = "none";
+  document.getElementById("step3").style.display = "none";
+
+  document.getElementById("step" + step).style.display = "block";
+}
+
+// PLACE ORDER
+function placeOrder() {
+  document.getElementById("step3").style.display = "none";
+  document.getElementById("step4").style.display = "block";
+
+  localStorage.removeItem("cart");
+}
+</script>
+</div>
+
+
+<h1 style="text-align:center;">Earrings Collection 💎</h1>
+
+<!-- SUB NAV -->
+<section class="sub-navbar">
+  <button class="active" onclick="filterItems('all', this)">All</button>
+  <button onclick="filterItems('gold', this)">Gold</button>
+  <button onclick="filterItems('diamond', this)">Diamond</button>
+  <button onclick="filterItems('silver', this)">Silver</button>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+
+  <div class="card gold">
+    <img src="image/download (2).webp">
+    <h3>Gold temple haram</h3>
+    <p>₹1499</p>
+    <button onclick="addToCart('Gold temple haram',1499)">Add to Cart</button>
+  </div>
+
+  <div class="card diamond">
+    <img src="image/download (4).webp">
+    <h3>Diamond stone necklase</h3>
+    <p>₹3499</p>
+    <button onclick="addToCart('Diamond stone necklase',3499)">Add to Cart</button>
+  </div>
+
+  <div class="card silver">
+    <img src="image/download (3).webp">
+    <h3>Silver stone haram</h3>
+    <p>₹999</p>
+    <button onclick="addToCart('Silver stone haram',999)">Add to Cart</button>
+  </div>
+
+  <div class="card gold">
+    <img src="image/shopping (2).webp">
+    <h3>pendant chain</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('pendant chain',2499)">Add to Cart</button>
+  </div>
+<div class="card diamond">
+    <img src="image/shopping (8).webp">
+    <h3>Butterfly pendant chain</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('Butterfly pendant chain<',2499)">Add to Cart</button>
+  </div>
+<div class="card gold">
+    <img src="image/download (1).webp">
+    <h3>silver stone nacklase</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('silver stone nacklase',2499)">Add to Cart</button>
+  </div>
+
+  <div class="card gold">
+    <img src="image/download (2).webp">
+    <h3>Gold temple haram</h3>
+    <p>₹1499</p>
+    <button onclick="addToCart('Gold temple haram',1499)">Add to Cart</button>
+  </div>
+
+  <div class="card diamond">
+    <img src="image/download (4).webp">
+    <h3>Diamond stone necklase</h3>
+    <p>₹3499</p>
+    <button onclick="addToCart('Diamond stone necklase',3499)">Add to Cart</button>
+  </div>
+
+  <div class="card silver">
+    <img src="image/download (3).webp">
+    <h3>Silver stone haram</h3>
+    <p>₹999</p>
+    <button onclick="addToCart('Silver stone haram',999)">Add to Cart</button>
+  </div>
+
+  <div class="card gold">
+    <img src="image/shopping (2).webp">
+    <h3>pendant chain</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('pendant chain',2499)">Add to Cart</button>
+  </div>
+<div class="card diamond">
+    <img src="image/shopping (8).webp">
+    <h3>Butterfly pendant chain</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('Butterfly pendant chain<',2499)">Add to Cart</button>
+  </div>
+<div class="card gold">
+    <img src="image/download (1).webp">
+    <h3>silver stone nacklase</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('silver stone nacklase',2499)">Add to Cart</button>
+  </div>
+
+  <div class="card gold">
+    <img src="image/download (2).webp">
+    <h3>Gold temple haram</h3>
+    <p>₹1499</p>
+    <button onclick="addToCart('Gold temple haram',1499)">Add to Cart</button>
+  </div>
+
+  <div class="card diamond">
+    <img src="image/download (4).webp">
+    <h3>Diamond stone necklase</h3>
+    <p>₹3499</p>
+    <button onclick="addToCart('Diamond stone necklase',3499)">Add to Cart</button>
+  </div>
+
+  <div class="card silver">
+    <img src="image/download (3).webp">
+    <h3>Silver stone haram</h3>
+    <p>₹999</p>
+    <button onclick="addToCart('Silver stone haram',999)">Add to Cart</button>
+  </div>
+
+  <div class="card gold">
+    <img src="image/shopping (2).webp">
+    <h3>pendant chain</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('pendant chain',2499)">Add to Cart</button>
+  </div>
+<div class="card diamond">
+    <img src="image/shopping (8).webp">
+    <h3>Butterfly pendant chain</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('Butterfly pendant chain<',2499)">Add to Cart</button>
+  </div>
+<div class="card gold">
+    <img src="image/download (1).webp">
+    <h3>silver stone nacklase</h3>
+    <p>₹2499</p>
+    <button onclick="addToCart('silver stone nacklase',2499)">Add to Cart</button>
+  </div>
+</section>
+
+<script>// FILTER
+function filterItems(type, btn) {
+  const cards = document.querySelectorAll(".card");
+
+  cards.forEach(card => {
+    if (type === "all" || card.classList.contains(type)) {
+      card.style.display = "block";
+    } else {
+      card.style.display = "none";
+    }
+  });
+
+  document.querySelectorAll(".sub-navbar button").forEach(b => {
+    b.classList.remove("active");
+  });
+
+  btn.classList.add("active");
+}</script>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo / About -->
+    <div class="footer-box">
+      <h2>Jewellery Shop</h2>
+      <p>Premium gold & diamond collections for every occasion.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Rings</a></li>
+        <li><a href="#">Bracelets</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Categories -->
+    <div class="footer-box">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="#">Gold</a></li>
+        <li><a href="#">Diamond</a></li>
+        <li><a href="#">Silver</a></li>
+        <li><a href="#">Offers</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: jewellery@gmail.com</p>
+      <p>Phone: +91 98765 43210</p>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 Jewellery Shop | All Rights Reserved</p>
+  </div>
+</footer>
+</body>
+</html>
